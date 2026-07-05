@@ -1,0 +1,53 @@
+body {
+  background-color: #EAF4FC;
+
+  * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+}
+
+.home-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.home-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.15);
+}
+
+
+.home-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.home-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.15) !important;
+}
+
+
+.navbar-custom {
+  background-color: #3A506B;
+}
+
+.navbar-custom .navbar-brand {
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+
+.navbar-custom .nav-link {
+  color: white !important;
+  margin-left: 15px;
+  transition: 0.3s;
+}
+
+.navbar-custom .nav-link:hover {
+  color: #2597cf !important;
+}
+
+.navbar-custom .active {
+  color: #d1dfd8 !important;
+  font-weight: bold;
+}
